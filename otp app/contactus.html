@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeLeaf.org" th:fragment="layout(content)">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Online test Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Jost:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .helpdesk {
+            min-height: 50vh;
+
+            width: 100%;
+            background-image: linear-gradient(#f8781f 60%, rgb(255, 213, 0));
+        }
+
+        .fixed-btn2 {
+            position: fixed;
+            right: -50px;
+            top: 50%;
+            height: 50px;
+            font-size: 18px;
+            padding-top: 10px;
+            z-index: 2;
+            background-color: #ef662f;
+            color: #fff;
+
+            transform: rotate(270deg);
+        }
+
+        fixed-btn2 {
+            position: fixed;
+            right: 10px;
+            top: 20%;
+            z-index: 2;
+            background-color: green;
+            color: #fff;
+
+            transform: rotate(270deg);
+        }
+
+        .fixed-btn2::before {
+            position: absolute;
+
+            z-index: -2;
+            height: 100%;
+            background-color: green;
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <!--Header-->
+
+
+    <div class="container-fluid">
+
+        <div class="row p-2" style="background-color: rgba(244, 242, 242, 0.868);">
+            <div class="col-md-3 p-0  w100">
+                <span><a href="https://www.facebook.com/Softprogroupofcompanies/" style="text-decoration: none;">
+                        <i class="fa-brands fa-facebook"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a></span>
+                <span><a href="#" style="text-decoration: none;">
+                        <i class="fa-brands fa-twitter"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a></span>
+                <span><a href="#" style="text-decoration: none;">
+                        <i class="fa-brands fa-youtube"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a></span>
+                <span><a href="#" style="text-decoration: none;">
+                        <i class="fa-brands fa-google-plus-g"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a></span>
+                <span><a href="#" style="text-decoration: none;">
+                        <i class="fa-brands fa-linkedin"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a></span>
+                <span><a href="https://www.instagram.com/softproindia/" style="text-decoration: none;">
+                        <i class="fa-brands fa-instagram"
+                            style="background-color:#ef662f; color:white; padding: 5px; border-radius:3px; font-size: 14px;"></i>
+                    </a> </span>
+            </div>
+            <div class="col-md-9">
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- navbar -->
+    <div class="container-fluid sticky-top bg-light">
+
+
+        <div class="row shadow">
+            <div class="col-md-2 w100">
+                <img src="images/logospi new.png" height="95" style="margin-left:60px;" class="w100img" alt="">
+            </div>
+            <div class="col-md-8 my-auto ">
+                <h5 class="mt-3 p-3 headlinetxt"
+                    style="font-weight: 800; color:#ef662f; font-weight: 900; font-size:24px;font-family: bookman old style;">
+                    Do Your Summer Internship
+                    under the guidance of Industry Experts from IIT Kanpur and IET Lucknow
+                </h5>
+            </div>
+            <div class="col-md-2 my-auto text-end w100">
+                <a href="/application">
+                    <button class="btn brn"
+                        style="height: 45px; width: 160px; background-color: #ef662f; font-weight:700;  color: white; border:0px; border-radius: 0px;">
+                        <i class="fa-solid fa-right-to-bracket"></i>&nbsp;&nbsp;Apply Now
+                    </button>
+                </a>
+
+            </div>
+        </div>
+        <div class="row shadow mt-1">
+            <nav class="navbar navbar-expand-lg" style="background-color: #ef662f;">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="/index" style="color: white; margin-left: 20px;">Home</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="/aboutus"
+                                    style="color: white; margin-left: 20px;">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/contactus" style="color: white; margin-left: 20px;">Contact
+                                    us</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/application"
+                                    style="color: white; margin-left: 20px;">Registration</a>
+                            </li>
+                            <li class="nav-item dropdown  ms-2">
+                                <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Login
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Admin Login</a></li>
+                                    <li><a class="dropdown-item" href="/studentlogin">Student Login</a></li>
+                                    <li>
+
+                                    </li>
+
+                                </ul>
+                            </li>
+
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                            <button class="btn btn-outline-success" style="background-color: #fff;"
+                                type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+
+
+    <!-- ===================================================================================================================================== -->
+
+
+    <!-- Contact 5 - Bootstrap Brain Component -->
+    <section class="py-3 py-md-5 py-xl-8">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <h1 class="fs-5 mb-2 text-secondary text-uppercase">Contact</h1>
+                    <div th:if="${message}">
+                        <p th:text="${message}" class="alert alert-success alert-dismissible"></p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row gy-4 gy-md-5 gy-lg-0 align-items-md-center">
+                <div class="col-12 col-lg-6">
+                    <div class="border overflow-hidden">
+
+                        <form class="form-group" method="post" th:object="${dto}">
+                            <div class="row gy-4 gy-xl-5 p-4 p-xl-5">
+                                <div class="col-12">
+                                    <label for="fullname" class="form-label">Full Name <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="fullname" name="fullname" value=""
+                                        required th:field="${dto.name}">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="email" class="form-label">Email <span
+                                            class="text-danger">*</span></label>
+                                    <div class="input-group">
+
+                                        <input type="email" class="form-control" id="email" name="email" value=""
+                                            required th:field="${dto.emailaddress}">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <div class="input-group">
+
+                                        <input type="tel" class="form-control" id="phone" name="phone" value=""
+                                            th:field="${dto.contactno}">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Gander<span
+                                            class="text-danger">*</span></label>
+                                    <input type="radio" required class="form-check-input" value="Male"
+                                        th:field="${dto.gender}" />Male
+                                    &nbsp; &nbsp;<input type="radio" required class="form-check-input" value="Female"
+                                        th:field="${dto.gender}" />Female
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message <span
+                                            class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="message" name="message" rows="3" required
+                                        th:field="${dto.enquirytext}"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="d-grid">
+                                        <button class="btn btn-primary btn-lg" type="submit">Send Message</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="row justify-content-xl-center">
+                        <div class="col-12 col-xl-11">
+
+                            <div class="row mb-sm-4 mb-md-5">
+                                <div class="col-12 col-sm-6">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.359334951461!2d80.96163497522478!3d26.92382057664054!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399957cc00000043%3A0xe946d5cb9b782188!2z4KS44KWJ4KSr4KWN4KSf4KSq4KWN4KSw4KWLIOCkh-CkguCkoeCkv-Ckr-CkviDgpJXgpILgpKrgpY3gpK_gpYLgpJ_gpLAg4KSf4KWH4KSV4KWN4KSo4KWL4KSy4KWJ4KSc4KWA4KScIOCkquCljeCksOCkviDgpLLgpL8!5e0!3m2!1shi!2sin!4v1726120532475!5m2!1shi!2sin"
+                                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+
+                            </div>
+                            <div>
+
+                                <div>
+                                    <h4 class="mb-2">Opening Hours</h4>
+                                    <p class="mb-2">Explore our business opening hours.</p>
+                                    <hr class="w-50 mb-3 border-dark-subtle">
+                                    <div class="d-flex mb-1">
+                                        <p class="text-secondary fw-bold mb-0 me-5">Mon - Fri</p>
+                                        <p class="text-secondary mb-0">9am - 5pm</p>
+                                    </div>
+                                    <div class="d-flex">
+                                        <p class="text-secondary fw-bold mb-0 me-5">Sat - Sun</p>
+                                        <p class="text-secondary mb-0">9am - 2pm</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- ===================================================================================================================================== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="helpdesk p-0" style="height: 450px;">
+        <div class="row ">
+            <div class="col-sm-4">
+                <div class="row">
+                    <div class="col-sm-12 mt-5 ms-5">
+                        <div class="section-title">
+                            <h3 style="color:black; text-align:left;font-family: Georgia;">Address</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-12 ms-5 pt-3" style="text-align: justify; color: black; font-family: Georgia;">
+                        <p>
+                            Head Office: Softpro Tower <br>
+                            Near New Hanuman Temple, Kapoorthala <br>
+                            Aliganj, Lucknow (UP)-226006
+                        </p>
+                        <p>
+                            Branch Office: Softpro House <br>
+                            3/213, Sector J, Jankipuram <br>
+                            Kursi Road, Lucknow
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-4">
+
+                <div class="row">
+                    <div class="col-sm-12 mt-5">
+                        <div class="section-title">
+                            <h3 style="color:black; text-align:left; font-family: bookman old style;">Help & Support
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-12   pt-3" style="text-align: justify;font-family: Georia;">
+                        <p>
+                            If you need immediate assistance or have any further questions, feel free to call us
+                            at given number below and you can also send me a mail on the given mail id.
+                        </p>
+                    </div>
+                </div>
+                <div class="row help-text text-dark">
+                    <div class="col-sm-6 mt-3">
+                        <h4 class="text-dark" style="color:black"><a
+                                href="/cdn-cgi/l/email-protection#157d6755667a736165677a7c7b717c743b7c7b"
+                                style="text-decoration: none; color:black;font-size: 22px;"> <span class="_cf_email_"
+                                    data-cfemail="afc7ddefdcc0c9dbdfddc0c6c1cbc6ce81c6c1">hr@softproindia.in</span></a>
+                        </h4>
+                    </div>
+                    <div class="col-sm-6 mt-3">
+                        <h4 class="text-dark"><a href="tel:7080102006"
+                                style="text-decoration: none; color:black;font-size: 22px;"> +91 7080102006</a></h4>
+                        <h4 class="text-dark"><a href="tel:7080462022"
+                                style="text-decoration: none; color:black ;font-size: 22px;"> +91 7080462022</a>
+                        </h4>
+                        <h4 class="text-dark"><a href="tel:7080422022"
+                                style="text-decoration: none; color:black;font-size: 22px;"> +91 7080422022</a></h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-4 pt-5">
+                <div class="image-help text-center mx-lg-0">
+                    <img src="images/help-desk1.png" class="img-fluid" />
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="copyright p-1 text-center mt-3 p-4  shadow-lg"
+                style="font-size:18px; font-weight:700; font-family:  Open Sans, sans-serif;">
+                &copy; Copyright <span>
+                    2024 Designed & Developed By | Softpro India Computer Technologies (P)
+                    Ltd.
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- End Footer -->
+    <a href="/ourexpert" class=" btn btn-success fixed-btn2"><i class="fa-solid fa-user"></i>&nbsp;&nbsp;Our
+        Experts</a>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+#ab{
+margin-left: 330px;
+height: 600px;
+font-size: 20px;
+}
+#about{
+    height: 350px;
+    background-image: url(../image/about.jpg);
+    background-size: cover;
+    
+}
+#about .col-sm-12 {
+    background-color: rgb(209, 142, 219,0.5);
+ height: 350px;
+ 
+}
+#about .col-sm-12 h1 {
+    line-height: 400px;
+    font-size: 60px;
+    
+} 
+.mycard:hover{
+margin-top: -30px;
+
+}
+.mycard{
+    transition: 0.5s ease;
+}
+.zoom-in div {
+    overflow: hidden;
+}
+
+.zoom-in:hover div img{
+    transform: scale(1.2);
+}
+.zoom-in{
+    transition: 0.5s ease;
+}

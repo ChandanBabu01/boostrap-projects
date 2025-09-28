@@ -1,0 +1,14 @@
+.section{
+    height: 200px;
+    width: 200px;
+    margin: 0px auto;
+    border-radius:50% ;
+    background-color: aqua;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.section img
+{
+    width: 100%;
+    
+}

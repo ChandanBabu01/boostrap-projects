@@ -1,0 +1,21 @@
+.mycard{
+    height: 450px;
+    background: rgb(241, 248, 155);
+    border-radius: 40px;
+    transition: 0.5s ease;
+}
+body{
+    background: rgb(158, 236, 242);
+}
+.mycard:hover{
+    margin-top: -30px;
+}
+.mycard div img{
+    transform: rotate(-20deg);
+    transition: 0.5s ease;
+}
+.mycard:hover div img{
+
+    margin-top: -120px;
+    transform: rotate(0deg);
+}
